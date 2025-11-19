@@ -13,7 +13,7 @@ body {
    Header
 ============================= */
 header {
-    background-color: #3a7bd5;
+    background-color: #37404e;
     color: #ffffff;
     padding: 30px 0;
     text-align: center;
@@ -31,7 +31,7 @@ main {
 }
 
 main h2 {
-    color: #3a7bd5;
+    color: #37404e;
     margin-top: 40px;
     font-weight: 600;
 }
